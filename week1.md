@@ -23,4 +23,4 @@ CHIP And {
 }
 
 ```
-![](D:\downloads%-zue37Q17b-9szpXeZ3vT3cSzk-k0.png)
+![not](./not.png)
