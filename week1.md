@@ -4,7 +4,7 @@
 ```
 
 ```
-![111](/thumbnail_1280X720.jpg)
+ ![111](/thumbnail_1280X720.jpg)
 ## and
 ```
 /**
