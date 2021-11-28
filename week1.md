@@ -37,7 +37,7 @@ CHIP And {
 
 ```
 
-##or
+## or
 ```
 /**
  * Or gate:
