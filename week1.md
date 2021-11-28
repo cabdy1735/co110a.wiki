@@ -2,7 +2,19 @@
 
 ## not
 ```
+/**
+ * Not gate:
+ * out = not in
+ */
 
+CHIP Not {
+    IN in;
+    OUT out;
+
+    PARTS:
+    // Put your code here:
+    Nand(a=in, b=in, out=out);
+}
 ```
 
 ## and
@@ -21,6 +33,27 @@ CHIP And {
     // Put your code here:
     Nand(a=a,b=b,out=ab);
     Not(in=ab,out=out);
+}
+
+```
+
+##or
+```
+/**
+ * Or gate:
+ * out = 1 if (a == 1 or b == 1)
+ *       0 otherwise
+ */
+
+CHIP Or {
+    IN a, b;
+    OUT out;
+
+    PARTS:
+    // Put your code here:
+    Not(in=a,out=na);
+    Not(in=b,out=nb);
+    Nand(a=na,b=nb,out=out);
 }
 
 ```
