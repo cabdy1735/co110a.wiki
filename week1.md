@@ -99,4 +99,23 @@ CHIP Mux {
 }
 ```
 ## DMux
+```
+/**
+ * Demultiplexor:
+ * {a, b} = {in, 0} if sel == 0
+ *          {0, in} if sel == 1
+ */
+
+CHIP DMux {
+    IN in, sel;
+    OUT a, b;
+
+    PARTS:
+    // Put your code here:
+    Not(in=sel,out=selo);
+    And(a=in,b=selo,out=a);
+    And(a=in,b=sel,out=b);
+}
+
+```
 ![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/IMG_20211126_113240.jpg)
