@@ -57,4 +57,8 @@ CHIP Or {
 }
 
 ```
+
+## Xor
+##　Mux
+＃＃　DMux
 ![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/IMG_20211126_113240.jpg)
