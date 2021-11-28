@@ -78,5 +78,25 @@ CHIP Xor {
 }
 ```
 ## Mux
+```
+/** 
+ * Multiplexor:
+ * out = a if sel == 0
+ *       b otherwise
+ */
+
+CHIP Mux {
+    IN a, b, sel;
+    OUT out;
+
+    PARTS:
+    // Put your code here:
+    Not(in=sel,out=selo);
+    And(a=a,b=selo,out=as);
+    And(a=b,b=sel,out=bs);
+
+    Or(a=as,b=bs,out=out);
+}
+```
 ## DMux
 ![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/IMG_20211126_113240.jpg)
