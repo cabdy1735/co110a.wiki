@@ -59,6 +59,24 @@ CHIP Or {
 ```
 
 ## Xor
+```
+/**
+ * Exclusive-or gate:
+ * out = not (a == b)
+ */
+
+CHIP Xor {
+    IN a, b;
+    OUT out;
+
+    PARTS:
+    // Put your code here:
+    Nand(a=a,b=b,out=nab);
+    Nand(a=a,b=nab,out=nna);
+    Nand(a=nab,b=b,out=nnb);
+    Nand(a=nna,b=nnb,out=out);
+}
+```
 ## Mux
 ## DMux
 ![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/IMG_20211126_113240.jpg)
