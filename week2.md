@@ -158,6 +158,18 @@ CHIP Mux8Way16 {
 ```
 ## DMux4Way
 ```
+CHIP DMux4Way {
+    IN in, sel[2];
+    OUT a, b, c, d;
+
+    PARTS:
+    // Put your code here:
+    DMux(in=in,sel=sel[1],a=ao,b=bo);
+	DMux(in=ao,sel=sel[0],a=a,b=b);
+	DMux(in=bo,sel=sel[0],a=c,b=d);
+}
 ```
 ## DMux8Way
+```
+```
 ## 證明迪摩根定律二式 Not(x Or y) = Not(x) And Not(y)
