@@ -78,6 +78,7 @@ CHIP Or16 {
     Or(a=a[15],b=b[15],out=out[15]);
 }
 ```
+![jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/or8way.jpg)
 ## mux16
 ```
 CHIP Mux16 {
