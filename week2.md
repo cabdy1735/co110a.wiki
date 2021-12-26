@@ -58,4 +58,18 @@ CHIP And16 {
 ## mux16
 ```
 ```
+
+## Or8Way
+```
+```
+## Mux4Way16
+```
+```
+## Mux8Way16
+```
+```
+## DMux4Way
+```
+```
+## DMux8Way
 ## 證明迪摩根定律二式 Not(x Or y) = Not(x) And Not(y)
