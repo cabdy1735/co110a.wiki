@@ -136,6 +136,7 @@ CHIP Mux4Way16 {
 	Mux16(a=q,b=r,sel=sel[1],out=out);
 }
 ```
+![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/mux4way16.jpg)
 ## Mux8Way16
 ```
 CHIP Mux8Way16 {
@@ -157,6 +158,7 @@ CHIP Mux8Way16 {
 	Mux16(a=y,b=z,sel=sel[2],out=out);
 }
 ```
+![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/mux8way16.jpg)
 ## DMux4Way
 ```
 CHIP DMux4Way {
@@ -170,6 +172,8 @@ CHIP DMux4Way {
 	DMux(in=bo,sel=sel[0],a=c,b=d);
 }
 ```
+![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/dmux4way16.jpg)
+
 ## DMux8Way
 ```
 CHIP DMux8Way {
@@ -190,3 +194,6 @@ CHIP DMux8Way {
 }
 ```
 ## 證明迪摩根定律二式 Not(x Or y) = Not(x) And Not(y)
+![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/not(xy).jpg)
+## 七段顯示器中指定的一根亮棒
+![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/34%257%3Da.jpg)
