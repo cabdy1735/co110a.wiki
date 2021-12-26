@@ -137,6 +137,24 @@ CHIP Mux4Way16 {
 ```
 ## Mux8Way16
 ```
+CHIP Mux8Way16 {
+    IN a[16], b[16], c[16], d[16],
+       e[16], f[16], g[16], h[16],
+       sel[3];
+    OUT out[16];
+
+    PARTS:
+    // Put your code here:
+    Mux16(a=a,b=b,sel=sel[0],out=q); 
+   	Mux16(a=c,b=d,sel=sel[0],out=r);
+	Mux16(a=e,b=f,sel=sel[0],out=s); 
+   	Mux16(a=g,b=h,sel=sel[0],out=t);
+
+	Mux16(a=q,b=r,sel=sel[1],out=y);
+	Mux16(a=s,b=t,sel=sel[1],out=z);
+
+	Mux16(a=y,b=z,sel=sel[2],out=out);
+}
 ```
 ## DMux4Way
 ```
