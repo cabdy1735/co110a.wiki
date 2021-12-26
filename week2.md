@@ -171,5 +171,21 @@ CHIP DMux4Way {
 ```
 ## DMux8Way
 ```
+CHIP DMux8Way {
+    IN in, sel[3];
+    OUT a, b, c, d, e, f, g, h;
+
+    PARTS:
+    // Put your code here:
+    DMux(in=in,sel=sel[2],a=ao,b=bo);
+
+	DMux(in=ao,sel=sel[1],a=aoo,b=boo);
+	DMux(in=bo,sel=sel[1],a=coo,b=doo);
+
+	DMux(in=aoo,sel=sel[0],a=a,b=b);
+	DMux(in=boo,sel=sel[0],a=c,b=d);
+	DMux(in=coo,sel=sel[0],a=e,b=f);
+	DMux(in=doo,sel=sel[0],a=g,b=h);
+}
 ```
 ## 證明迪摩根定律二式 Not(x Or y) = Not(x) And Not(y)
