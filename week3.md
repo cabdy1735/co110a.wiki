@@ -13,3 +13,12 @@ CHIP HalfAdder {
 
 ```
 ![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/halfadder.jpg)
+## FullAdder
+```
+```
+## Adder16
+```
+```
+## Inc16
+```
+```
