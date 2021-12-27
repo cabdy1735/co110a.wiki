@@ -8,7 +8,7 @@ CHIP HalfAdder {
     PARTS:
     // Put you code here:
     Xor(a=a,b=b,out=sum);
-	And(a=a,b=b,out=carry);
+    And(a=a,b=b,out=carry);
 }
 
 ```
