@@ -86,3 +86,4 @@ CHIP Inc16 {
    HalfAdder(a=in[15], b=c15, sum=out[15]);
 }
 ```
+![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/inc16.jpg)
