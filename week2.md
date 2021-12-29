@@ -89,20 +89,20 @@ CHIP Mux16 {
     // Put your code here:
     Mux(a=a[0],b=b[0],sel=sel,out=out[0]);
     Mux(a=a[1],b=b[1],sel=sel,out=out[1]);
-	Mux(a=a[2],b=b[2],sel=sel,out=out[2]);
-	Mux(a=a[3],b=b[3],sel=sel,out=out[3]);
-	Mux(a=a[4],b=b[4],sel=sel,out=out[4]);
-	Mux(a=a[5],b=b[5],sel=sel,out=out[5]);
-	Mux(a=a[6],b=b[6],sel=sel,out=out[6]);
-	Mux(a=a[7],b=b[7],sel=sel,out=out[7]);
-	Mux(a=a[8],b=b[8],sel=sel,out=out[8]);
-	Mux(a=a[9],b=b[9],sel=sel,out=out[9]);
-	Mux(a=a[10],b=b[10],sel=sel,out=out[10]);
-	Mux(a=a[11],b=b[11],sel=sel,out=out[11]);
-	Mux(a=a[12],b=b[12],sel=sel,out=out[12]);
-	Mux(a=a[13],b=b[13],sel=sel,out=out[13]);
-	Mux(a=a[14],b=b[14],sel=sel,out=out[14]);
-	Mux(a=a[15],b=b[15],sel=sel,out=out[15]);
+    Mux(a=a[2],b=b[2],sel=sel,out=out[2]);
+    Mux(a=a[3],b=b[3],sel=sel,out=out[3]);
+    Mux(a=a[4],b=b[4],sel=sel,out=out[4]);
+    Mux(a=a[5],b=b[5],sel=sel,out=out[5]);
+    Mux(a=a[6],b=b[6],sel=sel,out=out[6]);
+    Mux(a=a[7],b=b[7],sel=sel,out=out[7]);
+    Mux(a=a[8],b=b[8],sel=sel,out=out[8]);
+    Mux(a=a[9],b=b[9],sel=sel,out=out[9]);
+    Mux(a=a[10],b=b[10],sel=sel,out=out[10]);
+    Mux(a=a[11],b=b[11],sel=sel,out=out[11]);
+    Mux(a=a[12],b=b[12],sel=sel,out=out[12]);
+    Mux(a=a[13],b=b[13],sel=sel,out=out[13]);
+    Mux(a=a[14],b=b[14],sel=sel,out=out[14]);
+    Mux(a=a[15],b=b[15],sel=sel,out=out[15]);
 }
 ```
 
@@ -115,12 +115,12 @@ CHIP Or8Way {
     PARTS:
     // Put your code here:
     Or(a=in[0],b=in[1],out=a);
-	Or(a=a,b=in[2],out=b);
-	Or(a=b,b=in[3],out=c);
-	Or(a=c,b=in[4],out=d);
-	Or(a=d,b=in[5],out=e);
-	Or(a=e,b=in[6],out=f);
-	Or(a=f,b=in[7],out=out);
+    Or(a=a,b=in[2],out=b);
+    Or(a=b,b=in[3],out=c);
+    Or(a=c,b=in[4],out=d);
+    Or(a=d,b=in[5],out=e);
+    Or(a=e,b=in[6],out=f);
+    Or(a=f,b=in[7],out=out);
 }
 ```
 ## Mux4Way16
@@ -132,8 +132,8 @@ CHIP Mux4Way16 {
     PARTS:
     // Put your code here:
     Mux16(a=a,b=b,sel=sel[0],out=q); 
-   	Mux16(a=c,b=d,sel=sel[0],out=r);
-	Mux16(a=q,b=r,sel=sel[1],out=out);
+    Mux16(a=c,b=d,sel=sel[0],out=r);
+    Mux16(a=q,b=r,sel=sel[1],out=out);
 }
 ```
 ![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/mux4way16.jpg)
@@ -148,14 +148,14 @@ CHIP Mux8Way16 {
     PARTS:
     // Put your code here:
     Mux16(a=a,b=b,sel=sel[0],out=q); 
-   	Mux16(a=c,b=d,sel=sel[0],out=r);
-	Mux16(a=e,b=f,sel=sel[0],out=s); 
-   	Mux16(a=g,b=h,sel=sel[0],out=t);
+    Mux16(a=c,b=d,sel=sel[0],out=r);
+    Mux16(a=e,b=f,sel=sel[0],out=s); 
+    Mux16(a=g,b=h,sel=sel[0],out=t);
 
-	Mux16(a=q,b=r,sel=sel[1],out=y);
-	Mux16(a=s,b=t,sel=sel[1],out=z);
+    Mux16(a=q,b=r,sel=sel[1],out=y);
+    Mux16(a=s,b=t,sel=sel[1],out=z);
 
-	Mux16(a=y,b=z,sel=sel[2],out=out);
+    Mux16(a=y,b=z,sel=sel[2],out=out);
 }
 ```
 ![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/mux8way16.jpg)
@@ -168,8 +168,8 @@ CHIP DMux4Way {
     PARTS:
     // Put your code here:
     DMux(in=in,sel=sel[1],a=ao,b=bo);
-	DMux(in=ao,sel=sel[0],a=a,b=b);
-	DMux(in=bo,sel=sel[0],a=c,b=d);
+    DMux(in=ao,sel=sel[0],a=a,b=b);
+    DMux(in=bo,sel=sel[0],a=c,b=d);
 }
 ```
 ![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/dmux4way16.jpg)
@@ -184,13 +184,13 @@ CHIP DMux8Way {
     // Put your code here:
     DMux(in=in,sel=sel[2],a=ao,b=bo);
 
-	DMux(in=ao,sel=sel[1],a=aoo,b=boo);
-	DMux(in=bo,sel=sel[1],a=coo,b=doo);
+    DMux(in=ao,sel=sel[1],a=aoo,b=boo);
+    DMux(in=bo,sel=sel[1],a=coo,b=doo);
 
-	DMux(in=aoo,sel=sel[0],a=a,b=b);
-	DMux(in=boo,sel=sel[0],a=c,b=d);
-	DMux(in=coo,sel=sel[0],a=e,b=f);
-	DMux(in=doo,sel=sel[0],a=g,b=h);
+    DMux(in=aoo,sel=sel[0],a=a,b=b);
+    DMux(in=boo,sel=sel[0],a=c,b=d);
+    DMux(in=coo,sel=sel[0],a=e,b=f);
+    DMux(in=doo,sel=sel[0],a=g,b=h);
 }
 ```
 ## 證明迪摩根定律二式 Not(x Or y) = Not(x) And Not(y)
