@@ -60,6 +60,7 @@ CHIP RAM4K {
 }
 ```
 ## RAM16K
+4k->16k 只要4次，DMux和Mux為4Way
 ```
 CHIP RAM16K {
     IN in[16], load, address[14];
