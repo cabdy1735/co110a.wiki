@@ -25,9 +25,9 @@ CHIP ALU nostate{
     Not16(in=zyout,out=notzyout);
     Mux16(a=zyout,b=notzyout,sel=ny,out=nyout);
 
-    Add16(a=nyout,b=nxout,out=nxpny);
-    And16(a=nyout,b=nxout,out=nxtny);
-    Mux16(a=nxtny,b=nxpny,sel=f,out=fxy);
+    Add16(a=nyout,b=nxout,out=addxy);
+    And16(a=nyout,b=nxout,out=andxy);
+    Mux16(a=andxy,b=addxy,sel=f,out=fxy);
     
     Not16(in=fxy,out=nfxy);
     Mux16(a=fxy,b=nfxy,sel=no,out=out);
