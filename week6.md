@@ -78,4 +78,18 @@ CHIP RAM16K {
 ```
 PC
 ```
+CHIP PC {
+    IN in[16],load,inc,reset;
+    OUT out[16];
+
+    PARTS:
+    // Put your code here:
+    Register(in=if3,load=true,out=o,out=out);
+    Inc16(in=o,out=oInc);
+    Mux16(a=o,b=oInc,sel=inc,out=if1);
+    Mux16(a=if1,b=in,sel=load,out=if2);
+    Mux16(a=if2,b=false,sel=reset,out=if3);
+}
+
 ```
+![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/pc.jpg)
