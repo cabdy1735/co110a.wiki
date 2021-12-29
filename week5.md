@@ -41,3 +41,4 @@ CHIP Register {
 ## RAM8
 ```
 ```
+![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/ram8.jpg)
