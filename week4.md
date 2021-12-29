@@ -1,4 +1,4 @@
-## ALU nostate
+## ALU-nostat
 ```
 CHIP ALU nostate{
     IN  
