@@ -52,7 +52,7 @@ CHIP ALU {
 
     PARTS:
    // Put you code here:
-   Mux16(a=x,b=false,sel=zx,out=zxout);
+    Mux16(a=x,b=false,sel=zx,out=zxout);
     Not16(in=zxout,out=notzxout);
     Mux16(a=zxout,b=notzxout,sel=nx,out=nxout);
    
