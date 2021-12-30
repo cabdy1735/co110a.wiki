@@ -41,6 +41,7 @@ M=M-1
 ```
 
 ## Fill.asm
+程式參考老師範例https://gitlab.com/ccc110/co/-/blob/master/04/fill2/Fill.asm
 按鍵盤時黑，放開白
 16384-24575
 34756
