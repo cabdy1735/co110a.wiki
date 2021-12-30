@@ -76,7 +76,7 @@ CHIP RAM16K {
     Mux4Way16(a=r1,b=r2,c=r3,d=r4,sel=address[12..13],out=out);
 }
 ```
-PC
+## PC
 ```
 CHIP PC {
     IN in[16],load,inc,reset;
