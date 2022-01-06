@@ -45,7 +45,7 @@ CHIP CPU {
     
     Mux16(a=instruction, b=ALUout, sel=isC, out=Ain);
 
-    ARegister(in=Ain, load=Aload, out=Aout, out[0..14]=addressM);   // Aload = isA | (isC & d1),     addressM=Aout[0..14]
+    ARegister(in=Ain, load=Aload, out=Aout, out[0..14]=addressM); // Aload = isA | (isC & d1),addressM=Aout[0..14]
     
     // D register
     And(a=isC, b=d2, out=Dload);
