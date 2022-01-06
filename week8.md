@@ -64,7 +64,8 @@ CHIP CPU {
     Or(a=passLT, b=passEQ, out=passLE);
     Or(a=passLE, b=passGT, out=pass);
     And(a=isC, b=pass, out=PCload);       // PCload = isC & pass
-    PC(in=Aout, load=PCload, inc=true, reset=reset, out[0..14]=pc); // PCload = isC & ((ng&j1) | (zr&j2) | (!ng&!zr&j3))
+    PC(in=Aout, load=PCload, inc=true, reset=reset, out[0..14]=pc); 
+// PCload = isC & ((ng&j1) | (zr&j2) | (!ng&!zr&j3))
 
     // output
     And(a=isC, b=d3, out=writeM);         // writeM = isC & d3
