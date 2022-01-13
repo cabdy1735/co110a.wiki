@@ -1,5 +1,6 @@
 ## Mult.asm
-程式參考老師範例https://gitlab.com/ccc110/co/-/blob/master/04/mult/Mult.asm後自己寫的
+程式參考老師範例https://gitlab.com/ccc110/co/-/blob/master/04/mult/Mult.asm
+後自己寫的
 ```
 // int main() {
 //    int R0 = 3;
@@ -41,7 +42,8 @@ M=M-1
 ```
 
 ## Fill.asm
-程式引用老師範例https://gitlab.com/ccc110/co/-/blob/master/04/fill2/Fill.asm後加註解:
+程式引用老師範例https://gitlab.com/ccc110/co/-/blob/master/04/fill2/Fill.asm
+後加註解:
 
 * 按鍵盤時黑，放開白
 * 16384-24575螢幕
