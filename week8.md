@@ -3,7 +3,7 @@
 ![jpg](https://github.com/cabdy1735/co110a/blob/master/%E6%8C%87%E4%BB%A4.jpg)
 ![.jpg](https://github.com/cabdy1735/co110a/blob/master/jpg/cpu2.jpg)
 ![.jpg](https://github.com/cabdy1735/co110a/blob/master/pcload.jpg)
-程式參考老師範例:https://gitlab.com/ccc110/co/-/blob/master/05/CPU.hdl
+程式引用老師範例:https://gitlab.com/ccc110/co/-/blob/master/05/CPU.hdl
 ```
 CHIP CPU {
 
