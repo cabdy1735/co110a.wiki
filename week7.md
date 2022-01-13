@@ -41,13 +41,11 @@ M=M-1
 ```
 
 ## Fill.asm
-程式引用老師範例https://gitlab.com/ccc110/co/-/blob/master/04/fill2/Fill.asm
-註解:
+程式引用老師範例https://gitlab.com/ccc110/co/-/blob/master/04/fill2/Fill.asm後加註解:
 
 * 按鍵盤時黑，放開白
-* 16384-24575
-* 34756
-
+* 16384-24575螢幕
+* 24756鍵盤
 ```
 // FOREVER:          // (FOREVER)
 //   int i = 16384;  //   @16384, D=A, @i, M=D
