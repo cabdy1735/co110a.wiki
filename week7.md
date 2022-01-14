@@ -1,6 +1,5 @@
 ## Mult.asm
-程式參考老師範例https://gitlab.com/ccc110/co/-/blob/master/04/mult/Mult.asm
-後自己寫的
+程式使用老師範例https://gitlab.com/ccc110/co/-/blob/master/04/mult/Mult.asm
 ```
 // int main() {
 //    int R0 = 3;
